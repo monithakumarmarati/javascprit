@@ -12,3 +12,11 @@ if (age >= 18){
 else{
     console.log("I am a minor");
 }
+
+
+
+let age = 16;
+
+// we can do it using "CONDITIONAL OPERATOR"
+
+age >= 18 ? console.log("Major") : console.log("Minor");
